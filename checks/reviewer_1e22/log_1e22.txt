@@ -1,0 +1,10 @@
+K=13490737565
+branch 0 done t=51.1s reps=4203901165 checks=21253385618
+branch 1 done t=108.3s reps=8407768311 checks=42506523335
+branch 2 done t=181.7s reps=13536582231 checks=63252452171
+branch 3 done t=257.3s reps=18665396598 checks=83998382462
+total reps=18665396598 checks=83998382462 candidates=10 time=257.3s
+
+real	4m17.262s
+user	17m6.077s
+sys	0m0.031s
